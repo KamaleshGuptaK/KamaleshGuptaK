@@ -9,7 +9,7 @@ A passionate Data Analyst enthusiast from India with a strong interest in transf
 <ul>
 <li>📊 <b>I worked on:</b> Decathlon Sales and Customer Analytics Dashboard and PhonePe Transaction Analytics Dashboard.</li>
 
-<li>🌱 <b>I'm currently learning:</b> Artificial Interlligence.</li>
+<li>🌱 <b>I'm currently learning:</b> Artificial Intelligence.</li>
 
 <li>🤝 <b>I'm looking to collaborate on:</b> Data Analytics, Business Intelligence and Dashboard Development Projects.</li>
 
